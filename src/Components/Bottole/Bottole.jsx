@@ -1,7 +1,7 @@
 import React from 'react';
 import "./Bottole.css";
 
-const Bottole = ({bottole}) => {
+const Bottole = ({bottole, handleBuyNow}) => {
     const {img, name, price, ratings, ratingsCount, stock} = bottole;
 
     // console.log(bottole)
@@ -14,6 +14,7 @@ const Bottole = ({bottole}) => {
             <p>Rating : <b>{ratings}</b></p>
             <h5>Rating-Count : {ratingsCount}</h5>
             <p>Available : <b>{stock}</b></p>
+            <button onClick={() => handleBuyNow(bottole)} className='buy-now'>Buy Now</button>
         </div>
     );
 };

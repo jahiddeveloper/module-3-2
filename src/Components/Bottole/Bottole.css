@@ -23,3 +23,15 @@
 .dolar {
     color: white;
 }
+
+.buy-now {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 20px;
+}
+
+.added-to-card {
+    margin-top: 40px;
+    font-weight: 700;
+}
+

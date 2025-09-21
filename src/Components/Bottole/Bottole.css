@@ -1,0 +1,25 @@
+.bottole-card {
+    border: 2px solid tomato;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.img-center {
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.price {
+    text-align: right;
+    font-weight: 900;
+    margin-top: 40px;
+    color: tomato;
+    font-size: 18px;
+}
+
+.dolar {
+    color: white;
+}
